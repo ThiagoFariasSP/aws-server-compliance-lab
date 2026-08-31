@@ -1,0 +1,18 @@
+{
+    "timestamp": "2026-08-31T11:17:07.585797",
+    "remediated_servers": [
+        {
+            "server": "app01",
+            "actions": [
+                "Created /app/logs directory"
+            ]
+        },
+        {
+            "server": "app03",
+            "actions": [
+                "Installed nginx",
+                "Upgraded application version"
+            ]
+        }
+    ]
+}

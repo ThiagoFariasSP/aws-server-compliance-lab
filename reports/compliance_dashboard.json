@@ -1,0 +1,6 @@
+{
+    "total_servers": 3,
+    "compliant_servers": 1,
+    "non_compliant_servers": 2,
+    "compliance_percentage": 33.33
+}

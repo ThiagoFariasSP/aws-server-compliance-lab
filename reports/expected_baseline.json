@@ -1,0 +1,7 @@
+{
+  "nginx": true,
+  "ntp": true,
+  "sre_admin": true,
+  "logs_directory": true,
+  "app_version": "2.5.0"
+}

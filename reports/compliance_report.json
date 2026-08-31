@@ -1,0 +1,32 @@
+{
+    "timestamp": "2026-08-31T11:17:07.319899",
+    "servers": [
+        {
+            "server": "app01",
+            "nginx": true,
+            "ntp": true,
+            "sre_admin": true,
+            "logs_directory": false,
+            "app_version": "2.5.1",
+            "compliant": false
+        },
+        {
+            "server": "app02",
+            "nginx": true,
+            "ntp": true,
+            "sre_admin": true,
+            "logs_directory": true,
+            "app_version": "2.5.0",
+            "compliant": true
+        },
+        {
+            "server": "app03",
+            "nginx": false,
+            "ntp": true,
+            "sre_admin": true,
+            "logs_directory": true,
+            "app_version": "2.4.0",
+            "compliant": false
+        }
+    ]
+}
